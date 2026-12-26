@@ -55,6 +55,21 @@ Apple Silicon, macOS 14+. Grant Accessibility permission for the Finder drag
 gesture; the menu bar file picker works without it. The app is ad hoc signed and
 not notarized, so macOS may require opening it once from Finder.
 
+### keep-warm
+
+Menu bar app that keeps a MacBook's palm rest at a chosen temperature, with
+battery and chip temperature limits —
+[source](https://github.com/NoisyQubits/keep-my-mac-warm).
+
+```sh
+brew install --cask keep-warm
+open -a "Keep Warm"
+```
+
+Apple Silicon, macOS 15+. Tested on a MacBook Air M5. The app is ad hoc signed
+and not notarized, so macOS may ask you to allow it in System Settings > Privacy
+& Security.
+
 ### speechflow
 
 On-device macOS dictation — double-tap Right Shift, speak, and it types the
