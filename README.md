@@ -22,9 +22,9 @@ brew install recall
 echo 'source "$(brew --prefix recall)/libexec/recall.plugin.zsh"' >> ~/.zshrc
 ```
 
-ListView is active by default. Up/Down navigates candidates and Enter executes
-the selected command. Recall 0.2 uses a powder-gray selected row with
-bright-white text by default in both light and dark terminal profiles.
+Suggestions from your history appear as you type. Down selects one, Right accepts
+it, and Enter runs exactly what is on the command line. Up keeps walking through
+your history as usual.
 
 ### tripletap
 

@@ -6,8 +6,8 @@
 class Recall < Formula
   desc "History-backed predictive command suggestions for Zsh"
   homepage "https://github.com/NoisyQubits/recall"
-  url "https://github.com/NoisyQubits/recall/releases/download/v0.2.0/recall-0.2.0.tar.gz"
-  sha256 "791bbaf5fbf4b9c1502f9d73b430ffe0347601f07c237dac742853cf9c6b9f1f"
+  url "https://github.com/NoisyQubits/recall/releases/download/v0.3.0/recall-0.3.0.tar.gz"
+  sha256 "5b9e6315c34a70be522cf4ae11b99a3c1ebb560a09be613cdbe4931afea5c7db"
   license "MIT"
   head "https://github.com/NoisyQubits/recall.git", branch: "main"
 
@@ -23,8 +23,8 @@ class Recall < Formula
 
         source "#{opt_prefix}/libexec/recall.plugin.zsh"
 
-      Then start a new shell. ListView is active by default; no function key
-      or Ctrl-X press is required.
+      Then start a new shell. Suggestions appear as you type: Down selects one,
+      Right accepts it, and Enter runs exactly what is on the command line.
     EOS
   end
 
