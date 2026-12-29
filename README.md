@@ -84,3 +84,18 @@ open -a SpeechFlow
 Apple Silicon, macOS 13+. First launch downloads the speech model (~370 MB)
 once; then grant Microphone + Accessibility. The app is self-signed (not
 notarized) — if macOS blocks it, right-click → Open, or add `--no-quarantine`.
+
+### tidylater
+
+Menu bar app that renames and files your downloads after a while, using rules
+you set and Apple's on-device model
+([source](https://github.com/NoisyQubits/TidyLater)).
+
+```sh
+brew install --cask tidylater
+open -a TidyLater
+```
+
+Apple Silicon, macOS 26+, with Apple Intelligence turned on. The app is ad hoc
+signed and not notarized, so macOS may ask you to allow it in System Settings >
+Privacy & Security.
